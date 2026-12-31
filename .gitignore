@@ -1,0 +1,10 @@
+node_modules
+dist
+public/tesseract
+.env
+.env.*
+*.local
+.DS_Store
+screenshots
+test-results
+*.log
