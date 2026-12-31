@@ -1,4 +1,4 @@
-import { getCategory } from '../data/catalog';
+import { FOODS } from '../data/catalog';
 import type { CatalogFood, Location } from '../types';
 
 const STOPWORDS = new Set([
